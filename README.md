@@ -1,16 +1,15 @@
-## Hi there 👋
 
-<!--
-**ernestostarck/ernestostarck** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hola, soy Ernesto
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ernestostarck.github.io/)
+[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ernesto-arturo-starck-hern%C3%A1ndez/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ernesto.starck@gmail.com)
+
+
+* Soy Ingeniero Civil en Informática y Telecomunicaciones.
+* Visita mi [portafolio](ernestostarck.github.io)
+
+### Github Stats
+[![GitHub Streak](https://streak-stats.demolab.com/?user=ernestostarck)](https://git.io/streak-stats)
+
