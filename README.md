@@ -1,92 +1,210 @@
-# ¡Hola! Soy Ernesto Starck 👋
+<div align="center">
 
-> *"Turning data into decisions, code into products."*
+# Ernesto Starck
 
-[![Portfolio](https://img.shields.io/badge/Portafolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ernestostarck.github.io/)
+### Ingeniero Civil en Informática y Telecomunicaciones
+
+**Software Engineering · Data Analytics · Automation · Artificial Intelligence**
+
+*Building intelligent solutions through software, data and technology.*
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ernestostarck.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ernesto-arturo-starck-hern%C3%A1ndez/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ernesto.starck@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ernesto.starck@gmail.com)
+
+</div>
 
 ---
 
-## 🚀 Sobre Mí
+## 👨‍💻 Sobre mí
 
-Soy **Ingeniero Civil en Informática y Telecomunicaciones**, apasionado por construir soluciones que unen el desarrollo de software moderno con el poder del análisis de datos y el aprendizaje automático.
+Soy **Ingeniero Civil en Informática y Telecomunicaciones**, 
+con un perfil tecnológico multidisciplinario orientado al diseño, 
+desarrollo y optimización de soluciones digitales.
 
-- 🌐 Visita mi **[Portafolio Web](https://ernestostarck.github.io/)** para ver mis proyectos más recientes.
-- 🛠️ Experiencia en arquitecturas escalables, procesamiento de datos y despliegue de modelos de IA.
-- 🤖 Especializado en proyectos donde el **backend robusto** y el **análisis de datos** se encuentran.
-- 💡 Abierto a colaborar en proyectos de **IA médica**, **MLOps** y **desarrollo web fullstack**.
+Mi trabajo combina ingeniería de software, análisis de datos y 
+automatización para transformar necesidades reales en soluciones 
+tecnológicas funcionales.
+
+Me interesa especialmente construir herramientas que conecten 
+diferentes disciplinas, integrando lógica de negocio, procesamiento 
+de información y experiencias digitales.
+
+- 💻 Desarrollo de aplicaciones web y soluciones fullstack.
+- 📊 Análisis, procesamiento y transformación de datos.
+- ⚙️ Automatización de procesos y optimización de tareas.
+- 🤖 Exploración e integración de inteligencia artificial.
 - 📍 Santiago, Chile.
 
 ---
 
-## 🛠️ Tecnologías y Herramientas
+## 🧩 Áreas de especialización
 
-### 🖥️ Desarrollo Frontend & Backend
+<table>
+<tr>
+<td width="50%" valign="top">
 
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=flat-square&logo=express&logoColor=%2361DAFB)
-![Kotlin](https://img.shields.io/badge/Kotlin-%237F52FF.svg?style=flat-square&logo=kotlin&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white)
+### 💻 Software Engineering
 
-### 🤖 Data Science, IA & Machine Learning
+Desarrollo de aplicaciones y soluciones digitales, 
+desde la lógica de negocio hasta las interfaces.
 
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat-square&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-%23FA0F00.svg?style=flat-square&logo=jupyter&logoColor=white)
+- Desarrollo frontend y backend.
+- Arquitectura de aplicaciones.
+- Integración de APIs.
+- Diseño de soluciones web.
 
-### 🗄️ Bases de Datos
+</td>
+<td width="50%" valign="top">
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-%2300f.svg?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-F2C811?style=flat-square&logo=amazondynamodb&logoColor=black)
+### 📊 Data Analytics
 
-### ☁️ DevOps & Herramientas
+Transformación de información en conocimiento 
+útil para el análisis y la toma de decisiones.
 
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-%232671E5.svg?style=flat-square&logo=githubactions&logoColor=white)
+- Análisis exploratorio de datos.
+- Procesamiento y limpieza de información.
+- Consultas y modelamiento SQL.
+- Visualización y reportabilidad.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚙️ Automation & Integration
+
+Optimización de procesos mediante herramientas 
+de programación e integración de sistemas.
+
+- Automatización con Python.
+- Procesamiento de archivos y datos.
+- Integración de servicios y APIs.
+- Optimización de flujos de trabajo.
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 Artificial Intelligence
+
+Exploración de soluciones inteligentes aplicadas 
+a problemas concretos.
+
+- Machine Learning.
+- Modelamiento predictivo.
+- Procesamiento de datos.
+- Aplicaciones de IA.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Stack tecnológico
+
+### Programming Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white)
+![C Sharp](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+
+### Frontend & Backend Development
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+### Data Science & Artificial Intelligence
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+### Databases
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+### Tools & Infrastructure
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![LaTeX](https://img.shields.io/badge/LaTeX-%23008080.svg?style=flat-square&logo=latex&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 
 ---
 
-## 📊 Estadísticas de GitHub
+## 🚀 Proyectos destacados
 
-| Lenguajes más usados | Estadísticas Generales |
-| :---: | :---: |
-| ![Lenguajes más usados](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ernestostarck&layout=compact&theme=radical&hide_border=true) | ![Estadísticas de Ernesto](https://github-readme-stats-eight-theta.vercel.app/api?username=ernestostarck&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true) |
+### 📊 Market Insight
+Plataforma de inteligencia de mercado orientada al análisis 
+de oportunidades en procesos de contratación pública.
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=ernestostarck&theme=radical&hide_border=true)
+**Tecnologías:** Python · Data Analytics · Machine Learning
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ernestostarck&theme=radical&hide_border=true)
+[Ver repositorio](https://github.com/ernestostarck/market-insight)
+· [Ver demo](https://market-insight-seven.vercel.app/dashboard)
 
----
+### 🏥 SICATH
+Sistema de apoyo a la toma de decisiones clínicas, 
+con enfoque en el análisis y evaluación de imágenes 
+para el apoyo al cuidado de heridas.
 
-## 🎯 En qué estoy enfocado actualmente
+**Tecnologías:** React · Node.js · SQLite · Kotlin · Machine Learning
 
-- 🚀 Desarrollando habilidades en **MLOps** y despliegue de modelos de Machine Learning en producción.
-- 📊 Profundizando en analítica avanzada con **Python**, **SQL** y pipelines de datos.
-- 🏥 Explorando aplicaciones de **IA en el ámbito médico** (diagnóstico asistido, procesamiento de imágenes clínicas).
-- 🌐 Construyendo proyectos **fullstack** que integran modelos de ML con interfaces modernas.
+### 🌐 Portfolio
+Espacio profesional donde presento mi perfil, 
+experiencia, proyectos y conocimientos tecnológicos.
 
----
+**Tecnologías:** Angular · TypeScript · CSS
 
-## 💬 ¿Hablamos?
-
-¿Tienes un proyecto interesante o quieres colaborar en algo relacionado con IA, datos o desarrollo web?  
-**¡Escríbeme!** Siempre estoy abierto a nuevas ideas y desafíos.
-
-[![LinkedIn](https://img.shields.io/badge/Conectemos_en_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ernesto-arturo-starck-hern%C3%A1ndez/)
-[![Gmail](https://img.shields.io/badge/Envíame_un_correo-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ernesto.starck@gmail.com)
+[Visitar portafolio](https://ernestostarck.github.io/)
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ernestostarck&label=Visitas+al+perfil&color=blueviolet&style=flat-square" alt="ernestostarck" />
-</p>
+## 🌱 Actualmente explorando
+
+- Arquitecturas modernas de aplicaciones y soluciones fullstack.
+- Automatización e integración de sistemas.
+- Machine Learning y aplicaciones prácticas de IA.
+- Ingeniería de datos y optimización de pipelines.
+- MLOps y despliegue de soluciones inteligentes.
+
+---
+
+## 📈 GitHub Analytics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ernestostarck&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ernestostarck&layout=compact&theme=transparent&hide_border=true" />
+
+</div>
+
+---
+
+## 🤝 Conectemos
+
+Estoy abierto a oportunidades profesionales, 
+colaboraciones tecnológicas y proyectos que 
+representen nuevos desafíos.
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ernestostarck.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ernesto-arturo-starck-hern%C3%A1ndez/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ernesto.starck@gmail.com)
+
+</div>
